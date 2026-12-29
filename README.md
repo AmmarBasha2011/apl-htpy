@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة htpy للغة APL
 
 مكتبة htpy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `htpy`.
